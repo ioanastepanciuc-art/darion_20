@@ -8,5 +8,4 @@ Daria contribuie la proiect.
 
 
 
-Ionela coordonează proiectul darion\_20.
-
+Ionela coordonează proiectul darion_20, iar Daria se ocupă de documentație.

@@ -8,5 +8,5 @@ Daria contribuie la proiect.
 
 
 
-Echipa darion\_20 este formată din Ionela si Daria, eleve în grupa W2341.
+Ionela coordonează proiectul darion\_20.
 
